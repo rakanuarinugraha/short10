@@ -251,7 +251,7 @@ export default function DashboardPage() {
               </p>
             </div>
             <button className="btn-primary" type="submit" disabled={loading || !aliasValid}>
-              {loading ? "Memproses..." : "⚡ Persingkat Sekarang"}
+              {loading ? "Memproses..." : "⚡ Shorten"}
             </button>
           </form>
         </div>

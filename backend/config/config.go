@@ -16,6 +16,7 @@ type Config struct {
 	JWTSecret  string
 	AppPort    string
 	BaseURL    string
+	FrontendURL string
 }
 
 var AppConfig Config
@@ -34,8 +35,9 @@ func LoadConfig() {
 		DBPassword: getEnv("DB_PASSWORD", ""),
 		DBName:     getEnv("DB_NAME", "short10_db"),
 		JWTSecret:  getEnv("JWT_SECRET", "secret_default"),
-		AppPort:    getEnv("APP_PORT", "8080"),
+		AppPort:    getEnv("PORT", getEnv("APP_PORT", "8080")),
 		BaseURL:    getEnv("BASE_URL", "http://localhost:8080"),
+		FrontendURL: getEnv("FRONTEND_URL", "http://localhost:3000"),
 	}
 
 	log.Println("Konfigurasi berhasil dimuat")

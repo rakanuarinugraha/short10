@@ -18,7 +18,7 @@ func Connect() {
 
 	// Membuat string koneksi ke PostgreSQL
 	dsn := fmt.Sprintf(
-		"host=%s port=%s user=%s password=%s dbname=%s sslmode=disable",
+		"host=%s port=%s user=%s password=%s dbname=%s sslmode=require",
 		cfg.DBHost,
 		cfg.DBPort,
 		cfg.DBUser,
